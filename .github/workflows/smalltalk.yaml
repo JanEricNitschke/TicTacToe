@@ -16,7 +16,7 @@ jobs:
         working-directory: ./tictactoe_smalltalk
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: hpi-swa/setup-smalltalkCI@c0a3a3b942ac515b6c3846ca2f65802d353757ef # v1.6.3
+      - uses: hpi-swa/setup-smalltalkCI@bd371622e26479466c994aa017a562df71b26957 # v1.6.4
         id: smalltalkci
         with:
           smalltalk-image: 'Squeak64-trunk'
