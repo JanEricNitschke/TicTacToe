@@ -52,7 +52,7 @@ jobs:
           distribution: "oracle"
           java-version: "22"
       - name: Install clojure tools
-        uses: DeLaGuardo/setup-clojure@6d46099eae24853c33c0482f2bb54edf4f1a4c74 # 13.6
+        uses: DeLaGuardo/setup-clojure@904f30e4c15ed93873427f018aac3de830a2f04a # 13.6
         with:
           cli: latest
       - name: Setup ClojureScript version
@@ -95,7 +95,7 @@ jobs:
           cp docs/index.html public/index.html
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ./public
 
